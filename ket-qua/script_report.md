@@ -57,13 +57,14 @@ Cấu hình chung: PointPillars mặc định (Day 14), áp dụng đồng nhấ
   3. `L3` `s01f17` `#2368` (`Car`): cả `R_PTS` và `R_FAR_PTS` gắn cờ `E6` (0 điểm LiDAR ở 35,5 m) — khớp audit lượt K1, đã xóa.
 - **3 hộp có cờ `khop_audit=0` (`R_HEAD` và `R_CENTER`):**
   - `L1` `s01f00` `#1945` và `s01f09` `#1976` (cờ `E1` từ `R_HEAD`, xuất hiện ở cả `_T` và `_K1` thành 4 cờ); `L1` `s01f27` `#2038` (cờ `E7` từ `R_CENTER`, 2 cờ ở `_T` và `_K1`).
-  - Chiếu hộp lên ảnh camera cho thấy hướng đầu xe ở xa/góc khuất không kết luận chắc chắn được ở độ phân giải này, và hộp `#2038` chỉ nhận phản xạ LiDAR ở một mặt bên nên trọng tâm điểm dồn về mép hộp (báo động giả của `R_CENTER`). Nhóm giữ nguyên hộp và ghi chú lý do khi qua cổng QC.
+  - Hướng đầu của hai xe còn chờ xác minh bằng camera. Với `#2038`, điểm LiDAR tập trung về một mép hộp, có thể do xe chỉ phản xạ ở một mặt hoặc do hộp lệch tâm. Giữ trạng thái chờ phân xử cho cả ba hộp.
 
 ## 3. Kết quả Cổng QC Vòng 2 (`script_eval.py --round 2`)
 
 Ở Vòng 2, trước khi chuyền lượt, mỗi thành viên chạy `python ket-qua/checks.py <snapshot> --data-vf data`:
 - Cờ `R_PTS` và `R_FAR_PTS` giảm từ **12 cờ** (ở Vòng 1) xuống **0 cờ** trên toàn bộ các snapshot `r2_L*_T.csv` và `r2_L*_K1.csv`.
-- Tổng số cờ trên 6 snapshot (`_T` và `_K1` của `L1, L2, L3`) giảm từ **15 cờ** xuống còn **6 cờ** (chỉ còn đúng 3 hộp ở `L1`: `#1945`, `#1976` do `R_HEAD` và `#2038` do `R_CENTER`, đã được giải trình lý do giữ lại).
+- Tổng số cờ tính theo snapshot, hộp và mã lỗi giảm từ **15** xuống **6** trên 6 snapshot T/K1. Vòng 2 còn 3 hộp ở L1: `#1945`, `#1976` do `R_HEAD` và `#2038` do `R_CENTER`. Mỗi hộp xuất hiện ở cả T và K1.
+- Audit vòng 2 có 0 dòng đối chiếu. Recall là `null` (0/0) và precision theo audit có cận dưới 0/6. [Kết quả chạy](script_eval_r2.json) · [Danh sách cờ](flags_eval_r2.csv).
 
 ## 4. Hạn chế cần đọc kèm số đo
 - Recall `9/9` mang tính vòng tròn: 9 dòng audit được xác minh bằng chính tiêu chí số điểm LiDAR mà `R_PTS` và `R_FAR_PTS` dùng, nên script bắt được chúng là đương nhiên. Số đo này chưa chứng minh script bắt được lỗi mà người nhìn thấy bằng mắt.

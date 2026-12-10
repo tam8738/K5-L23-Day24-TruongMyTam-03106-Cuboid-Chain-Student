@@ -1,3 +1,4 @@
 de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
 ĐX-01,R-ATV-02,s01f17 #2368,"Vật 30–50 m cần >= 10 điểm; hộp < 5 điểm và trùng mặt đất là hộp ma, xóa.","Khi hộp < 5 điểm hoặc vật > 30 m có < 10 điểm, thì tác giả phải xóa trước khi lưu, đạt 0 cờ R_PTS/R_FAR_PTS ở snapshot T.","9/9 lỗi E6 vòng 1 là hộp thưa điểm còn sót (3 ở L1, 6 ở L3), nguồn PL",da_duyet,Nhóm ATV (theo yêu cầu của T)
 ĐX-02,R-ATV-03,s01f00 #1945,Xe đỗ cùng dãy phải cùng hướng.,"Khi script R_HEAD gắn cờ, thì người kiểm phải đối chiếu camera và ghi kết luận đúng/sai vào audit, đạt 100% cờ có kết luận.","R_HEAD: 4 cờ, 0 xác minh được ở vòng 1",da_duyet,Nhóm ATV (theo yêu cầu của T)
+ĐX-03,R-ATV-06,s01f27 #2038,Tâm hộp lệch cụm điểm tối đa 0.3 m.,"Khi cờ R_CENTER xuất hiện và LiDAR chỉ phủ một mặt, kiểm hai mép hộp ở Top và đối chiếu camera. Ghi chờ phân xử nếu thiếu bằng chứng.","2 cờ cho cùng hộp ở snapshot T và K1; 0 dòng audit xác nhận E7",cho_duyet,

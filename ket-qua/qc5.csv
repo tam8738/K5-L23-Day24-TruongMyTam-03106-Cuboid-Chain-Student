@@ -15,7 +15,7 @@ Q13,L1,s01f36,2087,Cyclist,11.6,dung,,,,khong,"258 điểm; kiểm tự động 
 Q14,L1,s01f27,2035,Car,20.5,dung,,,,khong,"188 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
 Q15,L1,s01f27,2027,Car,6.8,dung,,,,khong,"1970 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
 Q16,L1,s01f36,2064,Pedestrian,23.8,dung,,,,khong,"38 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
-Q17,L1,s01f27,2038,Car,22.3,sai,E7,chinh,R-ATV-06,co,"70 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
+Q17,L1,s01f27,2038,Car,22.3,sai,E7,chinh,R-ATV-06,yes,"70 điểm; cờ R_CENTER sơ bộ, chờ phân xử ĐX-03 bằng camera và góc Top"
 Q18,L1,s01f18,1994,Car,11.1,dung,,,,khong,"970 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
 Q19,L1,s01f09,1963,Car,5.0,dung,,,,khong,"2639 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"
 Q20,L1,s01f27,2025,Car,12.3,dung,,,,khong,"831 điểm; kiểm tự động bằng 8 luật checks.py trên snapshot r2_K2, chưa nhìn camera"

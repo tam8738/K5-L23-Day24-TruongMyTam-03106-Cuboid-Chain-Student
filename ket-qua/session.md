@@ -1,7 +1,7 @@
 # Session · Day 24
 
 - Nhóm: Nhom-ATV (A, T, V) · Dữ liệu: `sequence_01` (18 frame, mỗi người 6 frame)
-- SEED: (điền nếu Coach công bố)
+- SEED: Hồ sơ hiện tại chưa ghi SEED của Coach.
 - Danh sách frame: `local/frames.txt` (giữ nguyên thứ tự Coach/nhóm giao)
 - SHA256 danh sách frame: `f81a269ab656295e5bc87c1a72792919718ff0431c6bff3585928bebb0abd713`
 
