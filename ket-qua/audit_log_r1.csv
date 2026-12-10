@@ -1,0 +1,10 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f00,1947,Cyclist,A,T,2,E6,chinh,co,PL,"3 điểm LiDAR trong hộp, 25,5 m; hộp ma từ pre-label (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L1,s01f00,1949,Cyclist,A,T,2,E6,chinh,co,PL,"2 điểm LiDAR trong hộp, 27,9 m; hộp ma từ pre-label (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L1,s01f18,2002,Car,A,T,2,E6,chinh,co,PL,"5 điểm LiDAR ở 46,6 m, dưới 10 điểm xa 30 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f17,2368,Car,V,A,2,E6,chinh,co,PL,"0 điểm LiDAR trong hộp, 35,5 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f17,2373,Car,V,A,2,E6,chinh,co,PL,"5 điểm LiDAR ở 32,0 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f17,2376,Car,V,A,2,E6,chinh,co,PL,"6 điểm LiDAR ở 47,2 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f35,2440,Pedestrian,V,A,2,E6,chinh,co,PL,"3 điểm LiDAR trong hộp, 27,4 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f44,2490,Car,V,A,2,E6,chinh,co,PL,"2 điểm LiDAR trong hộp, 36,9 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
+1,L3,s01f53,2531,Car,V,A,2,E6,chinh,co,PL,"2 điểm LiDAR trong hộp, 36,5 m; hộp ma (R-ATV-02) · xác minh bằng điểm LiDAR, AI hỗ trợ"
