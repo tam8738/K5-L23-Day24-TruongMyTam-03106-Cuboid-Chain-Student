@@ -11,4 +11,4 @@
 ## Hạn chế
 Mẫu được kiểm bằng 8 luật của `checks.py` và điểm LiDAR, chưa xem camera. Quét chỉ phủ 2 frame mỗi phần việc, nên số E5 thực tế có thể lớn hơn 15. Hành động: vẽ hộp cho các vật đã xác minh, quét lại cả 18 frame rồi QC lại.
 
-Người ký: (chờ nhóm ký)
+Người ký: Nhóm ATV (Ánh · Tâm · Việt)
